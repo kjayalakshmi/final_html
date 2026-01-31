@@ -1,0 +1,181 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+/* ================= NAVBAR ================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(15, 23, 42, 0.95);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 15px;
+  gap: 25px;
+}
+
+.nav-list {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 600;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-list:hover {
+  color: #38bdf8;
+  border-bottom: 2px solid #38bdf8;
+}
+
+/* ================= HERO VIDEO ================= */
+.hero-video {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.hero-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5);
+}
+
+/* ================= NAME ================= */
+.name {
+  text-align: center;
+  font-size: 2.6rem;
+  margin: 30px 0;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+.hr {
+  width: 80%;
+  margin: auto;
+  border: 1px solid #334155;
+}
+
+/* ================= SECTIONS ================= */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #facc15;
+  border-left: 6px solid #38bdf8;
+  padding-left: 12px;
+}
+
+p {
+  margin-bottom: 15px;
+  font-size: 1.05rem;
+}
+
+/* LINKS */
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ================= LISTS ================= */
+ul,
+ol {
+  margin-left: 30px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ================= GLOSSARY ================= */
+dl {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+}
+
+dt {
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+dd {
+  margin-left: 20px;
+  margin-bottom: 10px;
+  color: #cbd5f5;
+}
+
+/* ================= PROJECT CARD ================= */
+.section-projects {
+  text-align: center;
+}
+
+.card {
+  margin-top: 30px;
+  background: #020617;
+  border-radius: 16px;
+  height: 250px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.8);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(56, 189, 248, 0.4);
+}
+
+/* ================= CONTACT ================= */
+#contact img {
+  margin-right: 15px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+#contact img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px #38bdf8);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .name {
+    font-size: 2rem;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  section {
+    padding: 30px 15px;
+  }
+}

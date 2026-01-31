@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+h1{
+    background: linear-gradient(blue, navy);
+    width: 450px;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px 15px;
+    border-radius: 15px;
+    box-shadow: 2px 5px 30px blue;
+}
+form{
+    width: 450px;
+    margin: 0px auto;
+    background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+}
+fieldset{
+    border-radius: 10px;
+    padding: 25px;
+    border: 2px solid navy;
+    width: 450px;
+     display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 20px auto;
+    box-shadow: 2px 5px 30px blue;
+  
+}
+legend{
+    background-color: rgb(108, 108, 216);
+    color: white;
+    border-radius: 5px;
+    padding: 10px 30px;
+    font-weight: 600;
+    font-size: 12px;
+}
+table{
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+td{
+    padding: 10px;
+}
+label{
+    color: white;
+    padding: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-size: 18px;
+    
+   
+   
+}
+input{
+    padding: 8px 10px;
+    border-radius: 10px;
+     background: linear-gradient(270deg,rgb(123,170,198),rgb(14, 117, 176),rgb(6, 97, 146));
+   
+}
+input[type="text"], input[type="email"], input[type="number"],input[type="date"],input[type="password"],input[type="select"]{
+    width: 85%;
+    border: 2px solid navy;
+    font-weight: 600;
+    color: #ffffff;
+   
+}
+input:focus{
+    background:aqua;
+}
+.tooltip{
+    background-color: lightseagreen;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    margin-top: 5px;
+   
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+    width: 85%;
+}
+
+input:focus+p{
+    display: block;
+}
+input[type="radio"]:checked
+{
+height: 15px;
+width: 15px;
+}
+input[type="radio"]:checked+label{
+    color: yellowgreen;
+    font-size: 20px;
+}
+.valid,.invalid{
+    height: 20px;
+    margin-top: 5px;
+    display: none;
+}
+
+input[type="email"]:focus:valid+p+.valid{
+    display: inline;
+}
+input[type="email"]:focus:invalid+p+.valid+.invalid{
+    display: inline;
+}
+#country{
+    width: 85%;
+  background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+  padding: 10px;
+  border-radius: 10px;
+}
+#feedback{
+    width: 85%;
+    
+    border-radius: 10px;
+    background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+}
+#resume{
+    width: 85%;
+}
+#course{
+    width: 100%;
+    background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid green;
+}
+#course option{
+    background-color: lightgray;
+    color: black;
+}
+#mode{
+     width: 100%;
+    background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+    padding: 10px;
+    border-radius: 10px;
+     border: 2px solid green;
+}
+
+#mode option{
+    
+    background-color: lightgray;
+    color: black;   
+}
+#duration{
+     width: 100%;
+    background: linear-gradient(270deg,rgb(123,170,198),rgb(5, 67, 103),rgb(8, 153, 231));
+    padding: 10px;
+    border-radius: 10px;
+     border: 2px solid green;
+}
+#duration option{
+    background-color: lightgray;
+    color: black;   
+}   
+#country option{
+    background-color: lightgray;
+    color: black;   
+}
+button{
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: navy;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 2px 5px 30px blue;
+    margin: 15px auto;
+    display: flex;
+    justify-content: center;
+}
+button:hover{
+    background-color: darkblue;
+    border: 2px solid green;
+}

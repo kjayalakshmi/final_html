@@ -1,0 +1,124 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+    color: #333;
+    line-height: 1.6;
+    padding: 10px;
+}
+
+/* Header Section */
+center h1 {
+    font-size: 2.5rem;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+center p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Navigation Links */
+center a {
+    text-decoration: none;
+    color: #1565c0;
+    font-weight: 600;
+    margin: 0 8px;
+}
+
+center a:hover {
+    color: #ff6f00;
+}
+
+/* Section Headings */
+h2 {
+    margin-top: 40px;
+    color: #0d47a1;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Description */
+p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+/* Buttons */
+button {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    background: linear-gradient(to right, #1976d2, #42a5f5);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Map iframe */
+iframe {
+    display: block;
+    margin: 0 auto 30px;
+    max-width: 90%;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Horizontal Line */
+hr {
+    margin: 40px auto;
+    width: 80%;
+    border: 1px solid #ccc;
+}
+
+/* Footer */
+center:last-of-type p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    center h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+}
